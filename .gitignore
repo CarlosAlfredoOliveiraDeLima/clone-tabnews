@@ -1,7 +1,5 @@
 # Default ignored files
 /shelf/
-/.idea/workspace.xml
-# Ignored default folder with query files
 /queries/
 # Datasource local storage ignored files
 /dataSources/
@@ -14,3 +12,22 @@
 node_modules/
 
 .next/
+
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+
+# Vercel (optional)
+.vercel/
+
+# macOS
+.DS_Store
